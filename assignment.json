@@ -114,7 +114,8 @@
      "text": null,
      "clip": "ANTIGRAVITY-rn-01-Quickstart",
      "loom": "https://www.loom.com/share/9d53fe524b77477aaa937d6220dd738f",
-     "filmed": "2026-11-27"
+     "filmed": "2026-11-27",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-01-Quickstart.json"
     }
    ],
    "finding": {
@@ -474,7 +475,8 @@
      "text": null,
      "clip": "ANTIGRAVITY-rn-13-HitlOverview",
      "loom": "https://www.loom.com/share/0538cca7fec74352bad2ca7f8c0e6327",
-     "filmed": "2026-11-27"
+     "filmed": "2026-11-27",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-13-HitlOverview.json"
     }
    ],
    "finding": {
@@ -624,7 +626,8 @@
      "text": null,
      "clip": "ANTIGRAVITY-rn-18-SubAgents",
      "loom": "https://www.loom.com/share/28547b8ede834e019fe395a3aaee8d67",
-     "filmed": "2026-11-27"
+     "filmed": "2026-11-27",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-18-SubAgents.json"
     }
    ],
    "finding": {
