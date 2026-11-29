@@ -24,3 +24,7 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 - multi-agent/subagents: NEW new (+376 / -0)
 - inspector: NEW new (+360 / -0)
 - sidebar: baseline saved (24 pages)
+
+## 2026-11-29 (inspector)
+
+- inspector: LOW prose (+1 / -1)

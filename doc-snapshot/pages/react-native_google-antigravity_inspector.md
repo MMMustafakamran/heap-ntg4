@@ -116,7 +116,7 @@ debugging question:
 | Question                                                    | Open                                                                | Related guide                                               |
 | ----------------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------- |
 | Which agent ran, and what did it do?                        | **Agent**                                                           | [Agent configuration](/react-native/google-antigravity/agent-config)                        |
-| Which events crossed the AG-UI connection?                  | **AG-UI Events**                                                    | [AG-UI protocol](/agentic-protocols/ag-ui)                  |
+| Which events crossed the AG-UI connection?                  | **AG-UI Events**                                                    | [AG-UI protocol](/react-native/google-antigravity/agentic-protocols/ag-ui)                  |
 | Which browser-side tools are registered?                    | **Frontend Tools**                                                  | [Frontend Tools](/react-native/google-antigravity/frontend-tools)                           |
 | What readable or document context was shared?               | **Context**                                                         | [Agent read-only context](/react-native/google-antigravity/shared-state/agent-readonly)     |
 | Which components can the agent render, and what did it see? | **Generative UI**                                                   | [Components and surfaces](/generative-ui/components)        |
