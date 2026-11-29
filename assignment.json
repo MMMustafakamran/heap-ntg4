@@ -116,7 +116,23 @@
      "loom": "https://www.loom.com/share/9d53fe524b77477aaa937d6220dd738f",
      "filmed": "2026-11-27"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "model: \"openai:gpt-6-luna\",",
+      "caption": "Only a built-in OpenAI agent; no Antigravity agent (FINDINGS.md #1)"
+     }
+    ],
+    "note": [
+     "this is the antigravity react native quickstart, it should give u a chat running on an antigravity agent",
+     "but the runtime only registers a built in openai agent, model openai gpt 6 luna",
+     "the chat works but its not antigravity at all",
+     "page never shows how to serve the antigravity agent or hook it into the runtime",
+     "had to guess the backend and an httpagent from ag-ui client which no install step names"
+    ]
+   }
   },
   {
    "id": "prebuilt-components",
@@ -460,7 +476,23 @@
      "loom": "https://www.loom.com/share/0538cca7fec74352bad2ca7f8c0e6327",
      "filmed": "2026-11-27"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Tap a slot, and the agent confirms the time you picked",
+      "caption": "Tapping a slot never completes (FINDINGS.md #10)"
+     }
+    ],
+    "note": [
+     "page says tap a slot and the agent confirms the time u picked",
+     "the card shows up fine, tue 9 am wed 2 pm none of these work",
+     "but tapping a slot does nothing visible, no done line, no reply, card stays open",
+     "the tap never sends anything back, no second request reaches the agent",
+     "so the run just stays paused"
+    ]
+   }
   },
   {
    "id": "use-interrupt",
@@ -594,7 +626,22 @@
      "loom": "https://www.loom.com/share/28547b8ede834e019fe395a3aaee8d67",
      "filmed": "2026-11-27"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "On the frontend, the delegation log is a reactive render of the",
+      "caption": "No frontend code for the log (FINDINGS.md #14)"
+     }
+    ],
+    "note": [
+     "page says the delegation log renders live as the supervisor calls sub agents",
+     "but theres no react native code for the log at all, just one sentence",
+     "had to write the whole frontend myself",
+     "and the agent imports httpx which the install step never installs"
+    ]
+   }
   },
   {
    "id": "inspector",

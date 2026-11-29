@@ -15,43 +15,21 @@ import { type Page } from 'playwright';
 import { type ActionContext, type PageActionHandler, type PageRecordConfig } from '../core/types';
 import { humanClick, humanGlide, sleep } from '../core/overlays/cursor';
 import { checkpoint, logAction, mark } from '../core/timeline';
-import { type DocEvidence, showFinding } from './doc-evidence';
 import { registerDocEvidence } from '../core/doc-evidence';
+import { loadFindings } from '../core/findings';
+import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
+import { humanizeNote } from '../core/overlays/note-style';
 import {
   appAlive, byLabel, center, dump, inputText, isRedbox, logcat, openDeepLink, sh, tapXY, texts, withDeviceLock,
   type UiNode,
 } from './adb';
 
-/** Finding clips (❌/⚠️, level 1): doc highlight before the IDE, Notepad after the demo. Filled per page. */
-export const FINDING_NOTES: Record<string, string> = {
-  quickstart: `this is the antigravity react native quickstart, it should give u a chat running on an antigravity agent
-but the runtime only registers a built in openai agent, model openai gpt 6 luna
-the chat works but its not antigravity at all
-page never shows how to serve the antigravity agent or hook it into the runtime
-had to guess the backend and an httpagent from ag-ui client which no install step names`,
-  hitl: `page says tap a slot and the agent confirms the time u picked
-the card shows up fine, tue 9 am wed 2 pm none of these work
-but tapping a slot does nothing visible, no done line, no reply, card stays open
-the tap never sends anything back, no second request reaches the agent
-so the run just stays paused`,
-  subagents: `page says the delegation log renders live as the supervisor calls sub agents
-but theres no react native code for the log at all, just one sentence
-had to write the whole frontend myself
-and the agent imports httpx which the install step never installs`,
-};
-export const FINDING_EVIDENCE: Record<string, DocEvidence[]> = {
-  quickstart: [
-    { text: 'model: "openai:gpt-6-luna",', caption: 'Only a built-in OpenAI agent; no Antigravity agent (FINDINGS.md #1)' },
-  ],
-  hitl: [
-    { text: 'Tap a slot, and the agent confirms the time you picked', caption: 'Tapping a slot never completes (FINDINGS.md #10)' },
-  ],
-  subagents: [
-    { text: 'On the frontend, the delegation log is a reactive render of the', caption: 'No frontend code for the log (FINDINGS.md #14)' },
-  ],
-};
-/** Level 2 (already reported): clip ends after the demo. */
-export const KNOWN_ISSUE = new Set<string>([]);
+/**
+ * Finding clips (❌/⚠️, level 1): doc highlight before the IDE, Notepad after the demo. Level 2
+ * (KNOWN_ISSUE, already reported): clip ends after the demo. The notes and evidence live on each
+ * page's `finding` record in assignment.json (core/findings.ts).
+ */
+export const { FINDING_NOTES, FINDING_EVIDENCE, KNOWN_ISSUE } = loadFindings();
 registerDocEvidence(FINDING_EVIDENCE, { skip: KNOWN_ISSUE });
 
 /** Pages whose composer is the doc's own ChatScreen with a "Send" button; the rest use CopilotChat's "↑". */
@@ -310,12 +288,24 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
   });
 }
 
+const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
+
+/** The Notepad note, with timeline marks (the doc highlight runs in the doc step, via core/doc-evidence). */
+async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
+  if (!note) return;
+  mark('notepad');
+  await openNotepad(page, fileName);
+  await typeInNotepad(page, humanizeNote(note), TYPING);
+  await closeNotepad(page, 4000);
+  mark('notepad-closed');
+}
+
 export const runAndroidStandard: PageActionHandler = async (page, config, root, ctx) => {
   try {
     await runAndroidChat(page, config, root, ctx);
   } finally {
     if (FINDING_NOTES[config.id] && !KNOWN_ISSUE.has(config.id)) {
-      await showFinding(page, config, FINDING_EVIDENCE[config.id], FINDING_NOTES[config.id]);
+      await writeFindingNote(page, FINDING_NOTES[config.id], `finding-${config.id}.txt`);
     }
   }
 };
