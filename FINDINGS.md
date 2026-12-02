@@ -79,3 +79,9 @@ Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native
 - **Doc:** "On the frontend, the delegation log is a reactive render of the `delegations` slot." (no snippet follows); install step `pip install ag-ui-antigravity google-antigravity`.
 - **Result:** the reader has to write the whole React Native UI; the agent module imports `httpx`, which the install step never names (same as the web page). With a harness log (`useAgent` + `agent.state.delegations`) and `httpx` added, 3 delegations complete (research, writing, critique).
 - Minor: text refers to "The LangGraph excerpt above" and "the Built-in Agent example", neither on the page.
+
+### Dead links (several pages)
+
+**Minor notes**
+- #15 Sub-agents, Shared State, Render agent state in your app and Agent Read-Only Context link `/react-native/google-antigravity/shared-state/streaming`, a 404 (drift 2026-12-02).
+- #16 Generative UI links `/react-native/google-antigravity/generative-ui/state-rendering`, a 404 (drift 2026-12-02).

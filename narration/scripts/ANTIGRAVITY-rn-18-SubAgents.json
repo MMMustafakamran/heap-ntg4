@@ -3,35 +3,48 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the sub agents page for Google Antigravity on React Native, and I'm reporting a problem on this page."
+   "text": "Ok, the Sub-agents page for Google Antigravity on React Native, and I'm flagging a problem."
   },
   {
    "at": "evidence",
-   "text": "This is the problem, it talks about a live delegation log, but there's no frontend code for it at all."
+   "text": "It mentions a live delegation log, but there's no frontend code for it."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is the app, with the page's agent code."
   },
   {
    "at": "added",
-   "text": "This part, the whole delegation log, wasn't on the page, so I wrote it myself."
+   "text": "This whole delegation log, I had to write myself."
   },
   {
    "at": "added#2",
-   "text": "And umm, the runtime file wasn't given either, so I added that too."
+   "text": "And the runtime file wasn't given, so I added it."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. With my log added, the three sub agents run and show up, but none of that UI comes from the page."
+   "text": "Let's start it up."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking for a short paragraph about solar energy."
+  },
+  {
+   "at": "sent",
+   "text": "This takes a bit, it's delegating."
+  },
+  {
+   "at": "result",
+   "text": "The log does fill in, but only because of the code I wrote, not the page."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page promises a live log but gives no React Native code for it, and the agent needs httpx, which the install never adds."
+   "text": "So the page promises a live log, gives no React Native code for it, and the agent needs a package the install step leaves out."
   },
   {
    "at": "+",
-   "text": "So yeah, kindly check this and fix it."
+   "text": "That's it, could you take a look?"
   }
- ]
+ ],
+ "page": "subagents"
 }

@@ -1,0 +1,9 @@
+{
+ "text": "It says tap a slot and the agent confirms the time you picked.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.715,
+ "file": "61627e919e6f62159919f0c6cdd53fa8.mp3",
+ "clip": "ANTIGRAVITY-rn-13-HitlOverview",
+ "at": "evidence"
+}

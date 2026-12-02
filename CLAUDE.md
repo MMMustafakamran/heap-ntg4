@@ -19,7 +19,7 @@ Docs QA harness for CopilotKit + Google Antigravity (react-native): https://docs
 
 ## This repo
 
-- GitHub: `MMMustafakamran/heap-ntg4` (branch `main`), peer `copilotkit-antigravity-react-native`.
+- GitHub: `MMMustafakamran/heap-ntg4` (branch `main`).
 - Ports (never 3000 / 8000):
   - **8150**: Metro bundler
   - **8151**: Copilot Runtime (doc's server.ts)

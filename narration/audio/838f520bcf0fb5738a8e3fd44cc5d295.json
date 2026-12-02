@@ -1,0 +1,9 @@
+{
+ "text": "So picking a slot should send the answer back and get a confirmation, but nothing goes back to the agent and the run stays paused.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.87,
+ "file": "838f520bcf0fb5738a8e3fd44cc5d295.mp3",
+ "clip": "ANTIGRAVITY-rn-13-HitlOverview",
+ "at": "notepad"
+}

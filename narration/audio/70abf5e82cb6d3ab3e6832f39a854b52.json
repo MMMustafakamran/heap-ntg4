@@ -1,0 +1,9 @@
+{
+ "text": "It answers, but that's the OpenAI agent, not Antigravity.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.876,
+ "file": "70abf5e82cb6d3ab3e6832f39a854b52.mp3",
+ "clip": "ANTIGRAVITY-rn-01-Quickstart",
+ "at": "result"
+}
