@@ -12,7 +12,10 @@
 import { definePages } from '../core/types';
 
 /** Registered but not recorded, with the reason printed on every run. */
-export const SKIP_RECORDING: Record<string, string> = {};
+export const SKIP_RECORDING: Record<string, string> = {
+  'use-interrupt':
+    'N/A: the rendered page says "Not available for Google Antigravity yet"; its code is another framework\'s showcase sample (AUTORECORDER §2b shape D, owner 2026-12-03: banner pages get no clip).',
+};
 
 export const PAGES = definePages([
   {
@@ -303,7 +306,7 @@ export const PAGES = definePages([
     prompt: "Say hello in one short sentence",
   },
   {
-    id: 'subagents',
+    id: 'subagents', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: "Sub-agents",
     videoName: 'SubAgents',
     docPath: 'multi-agent/subagents',

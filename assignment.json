@@ -640,8 +640,7 @@
     ],
     "note": [
      "page says the delegation log renders live as the supervisor calls sub agents",
-     "but theres no react native code for the log at all, just one sentence",
-     "had to write the whole frontend myself",
+     "no react native code for the log at all,just one sentence",
      "and the agent imports httpx which the install step never installs"
     ]
    }

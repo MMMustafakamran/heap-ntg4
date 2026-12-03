@@ -3,47 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, the Sub-agents page for Google Antigravity on React Native, and I'm flagging a problem."
+   "text": "So this is Sub-Agents for Antigravity on React Native."
   },
   {
    "at": "evidence",
-   "text": "It mentions a live delegation log, but there's no frontend code for it."
-  },
-  {
-   "at": "ide",
-   "text": "This is the app, with the page's agent code."
-  },
-  {
-   "at": "added",
-   "text": "This whole delegation log, I had to write myself."
-  },
-  {
-   "at": "added#2",
-   "text": "And the runtime file wasn't given, so I added it."
-  },
-  {
-   "at": "demo",
-   "text": "Let's start it up."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm asking for a short paragraph about solar energy."
-  },
-  {
-   "at": "sent",
-   "text": "This takes a bit, it's delegating."
-  },
-  {
-   "at": "result",
-   "text": "The log does fill in, but only because of the code I wrote, not the page."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page promises a live log, gives no React Native code for it, and the agent needs a package the install step leaves out."
+   "text": "The delegation log is the main thing, and here it's one sentence, no React Native code for it at all."
   },
   {
    "at": "+",
-   "text": "That's it, could you take a look?"
+   "text": "So the whole frontend for the log is left to you, the page can't work as written."
+  },
+  {
+   "at": "notepad",
+   "text": "And the agent also needs httpx, which the install step never mentions."
+  },
+  {
+   "at": "+",
+   "text": "Ok, that's it for this one."
   }
  ],
  "page": "subagents"
